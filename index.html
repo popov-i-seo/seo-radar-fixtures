@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Тестовый сайт SEO Radar</title>
+  <meta name="description" content="Статические страницы для проверки мониторинга SEO Radar.">
+  <link rel="canonical" href="https://popov-i-seo.github.io/seo-radar-fixtures/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Тестовый сайт SEO Radar</h1>
+    <p>Импортируй <a href="sitemap.xml">sitemap.xml</a> в SEO Radar и запусти первый обход, чтобы сохранить исходные значения.</p>
+    <p>Поменяй один файл, дождись публикации в GitHub Actions и запусти повторный обход. Верни исходное значение до принятия изменения и проверь статус «Вернулось к принятому».</p>
+    <table>
+      <thead><tr><th scope="col">Страница</th><th scope="col">Что изменить</th><th scope="col">Ожидаемый результат</th><th scope="col">GitHub</th></tr></thead>
+      <tbody>
+      <tr><th scope="row"><a href="fixtures/title.html">Title</a></th><td>Замени «Заголовок вкладки A» в теге title на «Заголовок вкладки B».</td><td>Title</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/title.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/h1.html">H1</a></th><td>Замени «Заголовок страницы A» в теге h1 на «Заголовок страницы B».</td><td>H1</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/h1.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/description.html">Description</a></th><td>Удали строку с meta name=&quot;description&quot;.</td><td>Description станет пустым.</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/description.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/canonical.html">Canonical</a></th><td>Замени адрес в link rel=&quot;canonical&quot; на https://popov-i-seo.github.io/seo-radar-fixtures/fixtures/title.html.</td><td>Canonical</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/canonical.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/content.html">Размеченный контент</a></th><td>Замени «Доставка по вторникам.» на «Доставка по четвергам.» внутри первой размеченной зоны.</td><td>Контент</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/content.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/ignored.html">Исключённый текст</a></th><td>Измени «Счётчик: 10» внутри зоны исключения и «Справка A» вне размеченных зон.</td><td>Очередь пуста.</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/ignored.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/status.html">HTTP-статус</a></th><td>Удали fixtures/status.html через GitHub и после проверки восстанови файл.</td><td>HTTP 200 → 404 → 200.</td><td><a href="https://github.com/popov-i-seo/seo-radar-fixtures/edit/main/fixtures/status.html">Файл</a></td></tr>
+      <tr><th scope="row"><a href="fixtures/redirect">Редирект</a></th><td>Проверь URL без завершающего слеша.</td><td>Переход на URL со слешем и конечный HTTP 200.</td><td></td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
